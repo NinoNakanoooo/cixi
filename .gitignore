@@ -1,0 +1,22 @@
+# 本地测试浏览器profile与截图产物
+build/profiles/
+build/edge-profile/
+build/shots/
+
+# 原始词书与下载缓存（体积大、可从公开来源重新获取）
+data_raw/*/
+data_raw/*.zip
+data_raw/*.json
+data_raw/ecdict.csv
+data_raw/range_test.bin
+data_raw/fetch.log
+
+# 本机发布辅助脚本与工作区私有数据
+scripts/gh.py
+.workbuddy/
+
+__pycache__/
+*.pyc
+
+# 未使用的大体积下载缓存
+data_raw/*.7z
